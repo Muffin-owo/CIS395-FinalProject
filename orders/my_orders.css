@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@200;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+::selection {
+    color: #00473c;
+    background: #e6ff55;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f3e7;
+}
+
+/* Navbar */
+.navbar {
+    background: #00473c;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(14, 21, 14, 0.4) 3px 3px 32px -10px;
+}
+
+.navbar .brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #e6ff55;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar .nav-links a {
+    color: #d8e5d6;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 0.017em;
+    transition: color 0.2s;
+}
+
+.navbar .nav-links a:hover {
+    color: #e6ff55;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px 20px;
+}
+
+.wide-container {
+    max-width: 1180px;
+}
+
+.page-title {
+    font-family: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+    font-size: 40px;
+    font-weight: 200;
+    color: #0e150e;
+    line-height: 1;
+    letter-spacing: -0.047em;
+    margin-bottom: 6px;
+}
+
+.page-subtitle {
+    font-size: 14px;
+    color: #8c8c82;
+    margin-bottom: 28px;
+    letter-spacing: 0.017em;
+    line-height: 1.29;
+}
+
+/* Table */
+.table-wrapper {
+    background: #d8e5d6;
+    border-radius: 24px;
+    box-shadow: rgba(14, 21, 14, 0.4) 3px 3px 32px -10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 980px;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #00473c;
+    color: #f4f3e7;
+}
+
+thead th {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+tbody tr {
+    border-bottom: 1px solid #9fa19f;
+    transition: background 0.15s;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #c8d9c6;
+}
+
+tbody td {
+    padding: 14px 18px;
+    font-size: 13px;
+    color: #0e150e;
+    letter-spacing: 0.017em;
+}
+
+tbody td .food-name {
+    font-weight: 700;
+    color: #0e150e;
+    line-height: 1.25;
+}
+
+tbody td .seller {
+    font-size: 12px;
+    color: #8c8c82;
+    margin-top: 2px;
+    letter-spacing: 0.017em;
+}
+
+.price {
+    font-weight: 700;
+    color: #00473c;
+    font-size: 14px;
+}
+
+.pickup-cell {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #00473c;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #00473c;
+    font-weight: 700;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 20px 0px 20px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.017em;
+}
+
+.badge-success {
+    background: #e6ff55;
+    color: #000000;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #8c8c82;
+}
+
+.empty-state i {
+    font-size: 48px;
+    margin-bottom: 16px;
+    color: #9fa19f;
+}
+
+.empty-state p {
+    font-size: 16px;
+    margin-bottom: 16px;
+    line-height: 1.25;
+    letter-spacing: 0.017em;
+}
+
+.btn-browse {
+    display: inline-block;
+    padding: 10px 40px;
+    background: #e6ff55;
+    color: #00473c;
+    border-radius: 1000px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: rgba(14, 21, 14, 0.4) 3px 3px 32px -10px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-browse:hover {
+    background: #d4ee40;
+    transform: translateY(-1px);
+}
